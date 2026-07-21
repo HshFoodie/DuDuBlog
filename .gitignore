@@ -1,0 +1,36 @@
+﻿# ===== Java / Maven =====
+target/
+*.class
+*.jar
+*.war
+*.log
+!.mvn/wrapper/maven-wrapper.jar
+
+# ===== Node.js / Vue =====
+node_modules/
+dist/
+.env.local
+.env.*.local
+*.local
+
+# ===== IDE =====
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+*~
+
+# ===== Docker =====
+deploy/mysql/data/
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== Misc =====
+*.tmp
+*.bak
+
+.gitconfig

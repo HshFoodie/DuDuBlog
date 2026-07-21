@@ -1,0 +1,2 @@
+﻿-- schema.sql
+-- TODO: 填写 MySQL 8.0 DDL 建表语句（含中文注释、is_deleted 软删除）
